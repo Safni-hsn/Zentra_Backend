@@ -1,0 +1,6 @@
+@ZentraBackend_HostAddress = http://localhost:5216
+
+GET {{ZentraBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

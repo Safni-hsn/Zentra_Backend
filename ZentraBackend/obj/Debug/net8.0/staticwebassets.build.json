@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "0kxZLd2uTykWzablglBtp7BhNO8tyJ1R0MFi0EDGsk4=",
+  "Source": "ZentraBackend",
+  "BasePath": "_content/ZentraBackend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
